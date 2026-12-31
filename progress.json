@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T16:56:58.433Z",
+  "generated_at": "2026-12-31T17:07:15.784Z",
   "items": {
     "intuition:dont-depend-on-neighbours": {
       "kind": "intuition",
@@ -26,6 +26,19 @@
       "last_pushed_at": "2026-12-31T16:56:57.600Z",
       "language": "python",
       "lines": 6
+    },
+    "intuition:how-surprising": {
+      "kind": "intuition",
+      "id": "how-surprising",
+      "title": "How surprising?",
+      "difficulty": "easy",
+      "category": "Chance and surprise",
+      "url": "https://www.deep-ml.com/intuition/how-surprising",
+      "path": "intuition/how-surprising-how-surprising",
+      "first_solved_at": "2026-12-31T17:07:14.953Z",
+      "last_pushed_at": "2026-12-31T17:07:14.953Z",
+      "language": "python",
+      "lines": 11
     }
   }
 }

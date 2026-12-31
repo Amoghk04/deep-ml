@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**2** solved · 1 problems · 0 labs · 0 math · 1 intuition
+**3** solved · 1 problems · 0 labs · 0 math · 2 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -19,6 +19,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | | Difficulty | Solved | |
 | --- | --- | --- | --- |
 | [Don’t depend on the neighbours](https://www.deep-ml.com/intuition/dont-depend-on-neighbours) | easy | 2026-12-31 | [solution](intuition/dont-depend-on-neighbours-don-t-depend-on-the-neighbours) |
+| [How surprising?](https://www.deep-ml.com/intuition/how-surprising) | easy | 2026-12-31 | [solution](intuition/how-surprising-how-surprising) |
 
 ---
 
